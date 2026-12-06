@@ -24,7 +24,7 @@
     "babel-loader": "^9.2.1",
     "babel-preset-react-app": "^10.1.0",
     "css-loader": "^7.1.2",
-    "eslint": "^8.57.1",
+    "eslint": "^10.16.0",
     "eslint-plugin-import": "^2.32.0",
     "eslint-plugin-react": "^7.37.0",
     "html-webpack-plugin": "^5.6.0",
